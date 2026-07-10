@@ -1,0 +1,94 @@
+/** Imports**/
+
+
+
+/** Montserrat **/
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+/** Syne **/
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;700&display=swap');
+
+
+
+
+* {
+  padding: 0%;
+  margin: 0%;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #0B0B0B;
+  color: #FAF4E4;
+  font-family: 'Montserrat', sans-serif;
+}
+
+
+
+.card-link {
+  list-style-type: none;
+}
+.card-link a {
+  text-decoration: none;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #0B0B0B;
+  padding: 10px;
+  border-radius: 5px;
+  margin: 10px;
+  color: #FAF4E4;
+  width: 210px;
+  transition: all 0.2s ease;
+}
+
+.card-link a:hover {
+  color: #FAF4E4;
+  opacity: 0.8;
+  transform: translateY(2px);
+  font-size: 25px;
+  padding: 15px;
+}
+
+
+.cardbox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+.cardbox-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #1E1E1E;
+  border: solid white 1px;
+  border-radius: 50px;
+  padding: 30px;
+  text-align: center;
+}
+
+.cardbox-icon {
+  max-height: 150px;
+  border-radius: 150px;
+  background-color: #0B0B0B;
+  transition: all 0.1s ease-in-out;
+}
+
+.cardbox-icon:hover {
+  max-height: 160px;
+}
+
+.cardbox-title {
+  font-size: 30px;
+  font-weight: 800;
+  font-style: italic;
+}
+
+.cardbox-title:hover {
+  color: royalblue;
+  transition: all 2s ease-in-out ;
+}
